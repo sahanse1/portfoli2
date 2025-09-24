@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    display: flex;   
+    height: 100vh;
+    width: 100vw;
+    flex-direction: column;
+    padding-right: 30px;
+    padding-left: 10px;
+    gap: 20px;
+    justify-content: space-around;
+}
+
+
+.navBar{
+    text-align: center;
+    border: 2px solid gray;
+    border-radius: 10px;
+}
+
+.navBarText{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+}
+
+.intro{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 60px;
+}
+
+.introPicDiv{
+    border: 2px solid rgb(225, 67, 67);
+    padding: 10px;
+    border-radius: 10%;
+}
+
+.introPic{
+   border: 1px solid black;
+   border-radius: 50%;
+}
+
+.introAbout{
+    border: 2px solid gray;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+}
+
+.introHeading{
+    font-size: 35px;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.introText{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 550;
+}
+
+.intro2{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    justify-content: center;
+    padding-block: 20px;
+}
+
+.intro2Skills{
+    border: 2px solid gray;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.intro2SkillsHeading{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid red;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.intro2SkillsList{
+    list-style-type: none;
+    border: 2px solid gray;
+    padding: 10px;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.intro2SkillsList li{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 10px;
+}
+
+.intro2Achieve{
+    border: 2px solid gray;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.intro2AchieveHeading{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid red;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+.intro2AchieveList{
+    font-size: 20px;
+    font-weight: 600;
+    list-style-type: none;
+    border: 2px solid gray;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.intro2AchieveList li{
+    padding-top: 15px;
+}
+
+.acedemic{
+
+}
+
+.acedemicHeading{
+
+}
+
+footer{
+
+}
+
